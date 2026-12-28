@@ -25,3 +25,67 @@ Dec 27 09:15:48 ubuntu-srv sshd[1310]: Failed password for analyst from 203.0.11
 Dec 27 09:16:02 ubuntu-srv sshd[1310]: Accepted password for analyst from 203.0.113.88 port 49811 ssh2
 Dec 27 09:16:02 ubuntu-srv sshd[1310]: pam_unix(sshd:session): session opened for user analyst(uid=1002) by (uid=0)
 Dec 27 09:45:19 ubuntu-srv sshd[1024]: pam_unix(sshd:session): session closed for user devops
+Dec 27 10:02:11 ubuntu-srv sshd[1405]: Invalid user ubuntu from 91.240.118.172 port 33410
+Dec 27 10:02:13 ubuntu-srv sshd[1405]: Failed password for invalid user ubuntu from 91.240.118.172 port 33410 ssh2
+Dec 27 10:02:15 ubuntu-srv sshd[1405]: Failed password for invalid user ubuntu from 91.240.118.172 port 33410 ssh2
+Dec 27 10:02:17 ubuntu-srv sshd[1405]: Failed password for invalid user test from 91.240.118.172 port 33412 ssh2
+Dec 27 10:02:19 ubuntu-srv sshd[1405]: Failed password for invalid user guest from 91.240.118.172 port 33414 ssh2
+Dec 27 10:02:21 ubuntu-srv sshd[1405]: Failed password for invalid user postgres from 91.240.118.172 port 33416 ssh2
+Dec 27 10:02:23 ubuntu-srv sshd[1405]: Failed password for invalid user oracle from 91.240.118.172 port 33418 ssh2
+Dec 27 10:02:25 ubuntu-srv sshd[1405]: Connection closed by invalid user oracle 91.240.118.172 port 33418 [preauth]
+Dec 27 10:15:00 ubuntu-srv CRON[1450]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 27 10:15:01 ubuntu-srv CRON[1450]: pam_unix(cron:session): session closed for user root
+Dec 27 10:33:19 ubuntu-srv sshd[1512]: Failed password for devops from 10.0.1.22 port 51900 ssh2
+Dec 27 10:33:25 ubuntu-srv sshd[1512]: Failed password for devops from 10.0.1.22 port 51900 ssh2
+Dec 27 10:33:34 ubuntu-srv sshd[1512]: Accepted password for devops from 10.0.1.22 port 51900 ssh2
+Dec 27 10:33:34 ubuntu-srv sshd[1512]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Dec 27 10:40:12 ubuntu-srv sudo:   devops : TTY=pts/2 ; PWD=/home/devops ; USER=root ; COMMAND=/bin/systemctl restart nginx
+Dec 27 10:40:12 ubuntu-srv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by devops(uid=1001)
+Dec 27 10:40:13 ubuntu-srv sudo: pam_unix(sudo:session): session closed for user root
+Dec 27 11:04:51 ubuntu-srv sshd[1601]: Failed password for root from 198.51.100.77 port 44120 ssh2
+Dec 27 11:04:54 ubuntu-srv sshd[1601]: Failed password for root from 198.51.100.77 port 44120 ssh2
+Dec 27 11:04:57 ubuntu-srv sshd[1601]: Failed password for root from 198.51.100.77 port 44120 ssh2
+Dec 27 11:05:00 ubuntu-srv sshd[1601]: Failed password for root from 198.51.100.77 port 44120 ssh2
+Dec 27 11:05:02 ubuntu-srv sshd[1601]: Disconnecting authenticating user root 198.51.100.77 port 44120: Too many authentication failures [preauth]
+Dec 27 11:20:10 ubuntu-srv sshd[1688]: Failed password for invalid user git from 172.16.0.45 port 58211 ssh2
+Dec 27 11:20:15 ubuntu-srv sshd[1688]: Connection closed by invalid user git 172.16.0.45 port 58211 [preauth]
+Dec 27 11:45:00 ubuntu-srv sshd[1290]: pam_unix(sshd:session): session closed for user analyst
+Dec 27 12:01:05 ubuntu-srv sshd[1720]: Failed password for root from 185.220.101.42 port 39102 ssh2
+Dec 27 12:01:08 ubuntu-srv sshd[1720]: Failed password for root from 185.220.101.42 port 39102 ssh2
+Dec 27 12:01:11 ubuntu-srv sshd[1720]: Failed password for root from 185.220.101.42 port 39102 ssh2
+Dec 27 12:01:12 ubuntu-srv sshd[1720]: Disconnecting authenticating user root 185.220.101.42 port 39102: Too many authentication failures [preauth]
+Dec 27 12:15:30 ubuntu-srv sshd[1755]: Invalid user support from 103.21.244.8 port 47210
+Dec 27 12:15:32 ubuntu-srv sshd[1755]: Failed password for invalid user support from 103.21.244.8 port 47210 ssh2
+Dec 27 12:15:34 ubuntu-srv sshd[1755]: Failed password for invalid user sales from 103.21.244.8 port 47212 ssh2
+Dec 27 12:15:36 ubuntu-srv sshd[1755]: Failed password for invalid user info from 103.21.244.8 port 47214 ssh2
+Dec 27 12:15:38 ubuntu-srv sshd[1755]: Failed password for invalid user billing from 103.21.244.8 port 47216 ssh2
+Dec 27 12:15:40 ubuntu-srv sshd[1755]: Failed password for invalid user webmaster from 103.21.244.8 port 47218 ssh2
+Dec 27 12:15:42 ubuntu-srv sshd[1755]: Failed password for invalid user jenkins from 103.21.244.8 port 47220 ssh2
+Dec 27 12:15:44 ubuntu-srv sshd[1755]: Failed password for invalid user docker from 103.21.244.8 port 47222 ssh2
+Dec 27 12:15:46 ubuntu-srv sshd[1755]: Failed password for invalid user ansible from 103.21.244.8 port 47224 ssh2
+Dec 27 12:15:48 ubuntu-srv sshd[1755]: Connection closed by invalid user ansible 103.21.244.8 port 47224 [preauth]
+Dec 27 12:30:01 ubuntu-srv CRON[1802]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 27 12:30:02 ubuntu-srv CRON[1802]: pam_unix(cron:session): session closed for user root
+Dec 27 12:44:10 ubuntu-srv sshd[1833]: Accepted publickey for backup from 10.0.1.99 port 50234 ssh2: RSA SHA256:4mN9bV2cX7zL1kJ8hG5fD3sA0pO6iU4yT2rE9wQ1
+Dec 27 12:44:10 ubuntu-srv sshd[1833]: pam_unix(sshd:session): session opened for user backup(uid=1005) by (uid=0)
+Dec 27 12:46:55 ubuntu-srv sshd[1833]: pam_unix(sshd:session): session closed for user backup
+Dec 27 13:02:18 ubuntu-srv sshd[1890]: Failed publickey for root from 89.248.165.110 port 36512 ssh2: RSA SHA256:7xC3vB9nM2mQ8wE4rT6yU1iO5pA0sD3fG7hJ2kL8
+Dec 27 13:02:20 ubuntu-srv sshd[1890]: Failed password for root from 89.248.165.110 port 36512 ssh2
+Dec 27 13:02:23 ubuntu-srv sshd[1890]: Failed password for root from 89.248.165.110 port 36512 ssh2
+Dec 27 13:02:26 ubuntu-srv sshd[1890]: Failed password for root from 89.248.165.110 port 36512 ssh2
+Dec 27 13:02:29 ubuntu-srv sshd[1890]: Failed password for root from 89.248.165.110 port 36512 ssh2
+Dec 27 13:02:32 ubuntu-srv sshd[1890]: Failed password for root from 89.248.165.110 port 36512 ssh2
+Dec 27 13:02:34 ubuntu-srv sshd[1890]: Disconnecting authenticating user root 89.248.165.110 port 36512: Too many authentication failures [preauth]
+Dec 27 13:19:41 ubuntu-srv sshd[1925]: Failed password for devops from 192.168.1.85 port 55109 ssh2
+Dec 27 13:19:48 ubuntu-srv sshd[1925]: Failed password for devops from 192.168.1.85 port 55109 ssh2
+Dec 27 13:19:55 ubuntu-srv sshd[1925]: Accepted password for devops from 192.168.1.85 port 55109 ssh2
+Dec 27 13:19:55 ubuntu-srv sshd[1925]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Dec 27 13:22:04 ubuntu-srv sudo:   devops : TTY=pts/3 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/docker ps
+Dec 27 13:22:04 ubuntu-srv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by devops(uid=1001)
+Dec 27 13:22:05 ubuntu-srv sudo: pam_unix(sudo:session): session closed for user root
+Dec 27 13:45:12 ubuntu-srv sshd[1980]: Invalid user pi from 141.98.10.63 port 48901
+Dec 27 13:45:14 ubuntu-srv sshd[1980]: Failed password for invalid user pi from 141.98.10.63 port 48901 ssh2
+Dec 27 13:45:16 ubuntu-srv sshd[1980]: Failed password for invalid user pi from 141.98.10.63 port 48901 ssh2
+Dec 27 13:45:18 ubuntu-srv sshd[1980]: Failed password for invalid user admin from 141.98.10.63 port 48903 ssh2
+Dec 27 13:45:20 ubuntu-srv sshd[1980]: Failed password for invalid user user from 141.98.10.63 port 48905 ssh2
+Dec 27 13:45:22 ubuntu-srv sshd[1980]: Connection closed by invalid user user 141.98.10.63 port 48905 [preauth]
