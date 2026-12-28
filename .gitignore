@@ -1,4 +1,31 @@
+# Python bytecode & cache
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Project outputs & sensitive data
 reports/
+*.csv
+*.json
+!sample_*.json
+
+# Real system logs (ignore all .log files except safe sample logs)
+*.log
+!sample_*.log
+
+# Secrets & environment variables
+.env
+*.pem
+*.key
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+
