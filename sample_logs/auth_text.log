@@ -1,0 +1,101 @@
+Dec 25 09:09:01 love CRON[103507]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:09:01 love CRON[103507]: pam_unix(cron:session): session closed for user root
+Dec 25 09:15:01 love CRON[105960]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:15:01 love CRON[105960]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 09:15:01 love CRON[105962]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:15:01 love CRON[105960]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:15:01 love CRON[105960]: pam_unix(cron:session): session closed for user root
+Dec 25 09:17:01 love CRON[106849]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:17:01 love CRON[106849]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 09:17:01 love CRON[106851]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:17:01 love CRON[106849]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:17:01 love CRON[106849]: pam_unix(cron:session): session closed for user root
+Dec 25 09:25:01 love CRON[111276]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:25:01 love CRON[111276]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 09:25:01 love CRON[111278]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:25:01 love CRON[111276]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:25:01 love CRON[111276]: pam_unix(cron:session): session closed for user root
+Dec 25 09:35:01 love CRON[115145]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:35:01 love CRON[115145]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 09:35:01 love CRON[115147]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:35:01 love CRON[115145]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:35:01 love CRON[115145]: pam_unix(cron:session): session closed for user root
+Dec 25 09:39:01 love CRON[117030]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:39:01 love CRON[117030]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 09:39:01 love CRON[117032]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:39:01 love CRON[117030]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 09:39:01 love CRON[117030]: pam_unix(cron:session): session closed for user root
+Dec 25 09:39:04 love systemd-logind[683]: The system will power off now!
+Dec 25 09:39:04 love systemd-logind[683]: System is powering down.
+Dec 25 09:39:04 love gdm-password][2136]: pam_unix(gdm-password:session): session closed for user love
+Dec 25 09:39:04 love systemd-logind[683]: Session 2 logged out. Waiting for processes to exit.
+Dec 25 09:39:05 love systemd-logind[683]: Removed session 2.
+Dec 25 09:39:05 love (sd-pam)[2241]: pam_unix(systemd-user:session): session closed for user love
+Dec 25 09:39:05 love systemd-logind[683]: Removed session 3.
+-- Boot c851c1f4f5dc424490465f425d1d343c --
+Dec 25 21:29:52 love systemd-logind[682]: New seat seat0.
+Dec 25 21:29:52 love systemd-logind[682]: Watching system buttons on /dev/input/event6 (ASUF1411:00 2808:0204 Keyboard)
+Dec 25 21:29:52 love systemd-logind[682]: Watching system buttons on /dev/input/event1 (Power Button)
+Dec 25 21:29:52 love systemd-logind[682]: Watching system buttons on /dev/input/event2 (Lid Switch)
+Dec 25 21:29:52 love systemd-logind[682]: Watching system buttons on /dev/input/event0 (AT Translated Set 2 keyboard)
+Dec 25 21:29:53 love gdm-launch-environment][909]: pam_unix(gdm-launch-environment:session): session opened for user gdm-greeter(uid=60578) by (uid=0)
+Dec 25 21:29:53 love systemd-logind[682]: New session 'c1' of user 'gdm-greeter' with class 'greeter' and type 'wayland'.
+Dec 25 21:29:53 love (systemd)[927]: pam_unix(systemd-user:session): session opened for user gdm-greeter(uid=60578) by gdm-greeter(uid=0)
+Dec 25 21:29:53 love systemd-logind[682]: New session '1' of user 'gdm-greeter' with class 'manager-early' and type 'unspecified'.
+Dec 25 21:29:54 love gdm-launch-environment][909]: pam_kwallet5(gdm-launch-environment:session): pam_kwallet5: pam_sm_open_session
+Dec 25 21:29:54 love gdm-launch-environment][909]: pam_kwallet5(gdm-launch-environment:session): pam_kwallet5: open_session called without kwallet5_key
+Dec 25 21:29:58 love realmd[1329]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Dec 25 21:29:58 love realmd[1329]: holding daemon: startup
+Dec 25 21:29:58 love realmd[1329]: starting service
+Dec 25 21:29:58 love realmd[1329]: connected to bus
+Dec 25 21:29:58 love realmd[1329]: GLib-GIO: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+Dec 25 21:29:58 love realmd[1329]: released daemon: startup
+Dec 25 21:29:58 love realmd[1329]: claimed name on bus: org.freedesktop.realmd
+Dec 25 21:30:58 love realmd[1329]: quitting realmd service after timeout
+Dec 25 21:30:58 love realmd[1329]: stopping service
+Dec 25 21:31:14 love gdm-password][2332]: pam_kwallet5(gdm-password:auth): pam_kwallet5: pam_sm_authenticate
+Dec 25 21:31:14 love gdm-password][2332]: gkr-pam: unable to locate daemon control file
+Dec 25 21:31:14 love gdm-password][2332]: gkr-pam: stashed password to try later in open session
+Dec 25 21:31:14 love gdm-password][2332]: pam_kwallet5(gdm-password:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:31:14 love gdm-password][2332]: pam_unix(gdm-password:session): session opened for user love(uid=1000) by love(uid=0)
+Dec 25 21:31:14 love systemd-logind[682]: New session '2' of user 'love' with class 'user' and type 'wayland'.
+Dec 25 21:31:14 love (systemd)[2442]: pam_unix(systemd-user:session): session opened for user love(uid=1000) by love(uid=0)
+Dec 25 21:31:14 love systemd-logind[682]: New session '3' of user 'love' with class 'manager' and type 'unspecified'.
+Dec 25 21:31:15 love gdm-password][2332]: pam_kwallet5(gdm-password:session): pam_kwallet5: pam_sm_open_session
+Dec 25 21:31:15 love gdm-password][2332]: gkr-pam: unlocked login keyring
+Dec 25 21:31:19 love realmd[4501]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+Dec 25 21:31:19 love realmd[4501]: holding daemon: startup
+Dec 25 21:31:19 love realmd[4501]: starting service
+Dec 25 21:31:19 love realmd[4501]: connected to bus
+Dec 25 21:31:19 love realmd[4501]: GLib-GIO: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+Dec 25 21:31:19 love realmd[4501]: released daemon: startup
+Dec 25 21:31:19 love realmd[4501]: claimed name on bus: org.freedesktop.realmd
+Dec 25 21:31:20 love gdm-launch-environment][909]: pam_unix(gdm-launch-environment:session): session closed for user gdm-greeter
+Dec 25 21:31:20 love gdm-launch-environment][909]: pam_kwallet5(gdm-launch-environment:session): pam_kwallet5: pam_sm_close_session
+Dec 25 21:31:20 love systemd-logind[682]: Session c1 logged out. Waiting for processes to exit.
+Dec 25 21:31:20 love systemd-logind[682]: Removed session c1.
+Dec 25 21:31:31 love (sd-pam)[930]: pam_unix(systemd-user:session): session closed for user gdm-greeter
+Dec 25 21:31:31 love systemd-logind[682]: Removed session 1.
+Dec 25 21:32:20 love realmd[4501]: quitting realmd service after timeout
+Dec 25 21:32:20 love realmd[4501]: stopping service
+Dec 25 21:34:10 love gnome-keyring-daemon[2481]: asked to register item /org/freedesktop/secrets/collection/login/1, but it's already registered
+Dec 25 21:35:01 love CRON[10841]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:35:01 love CRON[10841]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 21:35:01 love CRON[10843]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:35:01 love CRON[10841]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:35:01 love CRON[10841]: pam_unix(cron:session): session closed for user root
+Dec 25 21:39:01 love CRON[12787]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:39:01 love CRON[12787]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 21:39:01 love CRON[12790]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:39:01 love CRON[12787]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:39:01 love CRON[12787]: pam_unix(cron:session): session closed for user root
+Dec 25 21:45:01 love CRON[15639]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:45:01 love CRON[15639]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 21:45:01 love CRON[15641]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:45:01 love CRON[15639]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:45:01 love CRON[15639]: pam_unix(cron:session): session closed for user root
+Dec 25 21:55:01 love CRON[19762]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:55:01 love CRON[19762]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 25 21:55:01 love CRON[19764]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:55:01 love CRON[19762]: pam_kwallet5(cron:setcred): pam_kwallet5: pam_sm_setcred
+Dec 25 21:55:01 love CRON[19762]: pam_unix(cron:session): session closed for user root

@@ -1,0 +1,27 @@
+Dec 27 08:12:04 ubuntu-srv sshd[1024]: Accepted publickey for devops from 10.0.1.15 port 54322 ssh2: ED25519 SHA256:9xK2pL8mQ1wR5tY7uI0oP3aS6dF9gH2jK4lZ8xC1vB
+Dec 27 08:12:04 ubuntu-srv sshd[1024]: pam_unix(sshd:session): session opened for user devops(uid=1001) by (uid=0)
+Dec 27 08:14:19 ubuntu-srv sudo:   devops : TTY=pts/0 ; PWD=/home/devops ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 27 08:14:19 ubuntu-srv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by devops(uid=1001)
+Dec 27 08:15:02 ubuntu-srv sudo: pam_unix(sudo:session): session closed for user root
+Dec 27 08:22:11 ubuntu-srv sshd[1108]: Failed password for invalid user admin from 185.220.101.42 port 41920 ssh2
+Dec 27 08:22:14 ubuntu-srv sshd[1108]: Failed password for invalid user admin from 185.220.101.42 port 41920 ssh2
+Dec 27 08:22:17 ubuntu-srv sshd[1108]: Failed password for invalid user admin from 185.220.101.42 port 41920 ssh2
+Dec 27 08:22:18 ubuntu-srv sshd[1108]: Connection closed by invalid user admin 185.220.101.42 port 41920 [preauth]
+Dec 27 08:25:40 ubuntu-srv sshd[1142]: Invalid user deploy from 185.220.101.42 port 51204
+Dec 27 08:25:42 ubuntu-srv sshd[1142]: Failed password for invalid user deploy from 185.220.101.42 port 51204 ssh2
+Dec 27 08:25:45 ubuntu-srv sshd[1142]: Failed password for invalid user deploy from 185.220.101.42 port 51204 ssh2
+Dec 27 08:30:01 ubuntu-srv CRON[1189]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 27 08:30:02 ubuntu-srv CRON[1189]: pam_unix(cron:session): session closed for user root
+Dec 27 08:41:10 ubuntu-srv sshd[1215]: Failed password for root from 45.33.32.156 port 38912 ssh2
+Dec 27 08:41:13 ubuntu-srv sshd[1215]: Failed password for root from 45.33.32.156 port 38912 ssh2
+Dec 27 08:41:16 ubuntu-srv sshd[1215]: Failed password for root from 45.33.32.156 port 38912 ssh2
+Dec 27 08:41:19 ubuntu-srv sshd[1215]: Disconnecting authenticating user root 45.33.32.156 port 38912: Too many authentication failures [preauth]
+Dec 27 09:05:33 ubuntu-srv sshd[1290]: Accepted password for analyst from 192.168.1.50 port 60112 ssh2
+Dec 27 09:05:33 ubuntu-srv sshd[1290]: pam_unix(sshd:session): session opened for user analyst(uid=1002) by (uid=0)
+Dec 27 09:07:12 ubuntu-srv sudo:  analyst : TTY=pts/1 ; PWD=/home/analyst ; USER=root ; COMMAND=/bin/cat /var/log/auth.log
+Dec 27 09:07:12 ubuntu-srv sudo: pam_unix(sudo:session): session opened for user root(uid=0) by analyst(uid=1002)
+Dec 27 09:07:12 ubuntu-srv sudo: pam_unix(sudo:session): session closed for user root
+Dec 27 09:15:48 ubuntu-srv sshd[1310]: Failed password for analyst from 203.0.113.88 port 49811 ssh2
+Dec 27 09:16:02 ubuntu-srv sshd[1310]: Accepted password for analyst from 203.0.113.88 port 49811 ssh2
+Dec 27 09:16:02 ubuntu-srv sshd[1310]: pam_unix(sshd:session): session opened for user analyst(uid=1002) by (uid=0)
+Dec 27 09:45:19 ubuntu-srv sshd[1024]: pam_unix(sshd:session): session closed for user devops
