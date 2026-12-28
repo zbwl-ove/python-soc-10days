@@ -69,6 +69,8 @@ When searching across multi-line blocks of text, pass `flags=re.M` (`re.MULTILIN
 ```python
 import re
 
+# imp 
+
 log_text = """Dec 28 06:10:01 server sshd[1024]: Failed password for root from 192.168.1.45 port 54322
 Dec 28 06:10:05 server sshd[1025]: Accepted password for admin from 10.0.0.12 port 51200
 Dec 28 06:11:12 server sshd[1026]: Failed password for invalid user guest from 203.0.113.8 port 49152"""
